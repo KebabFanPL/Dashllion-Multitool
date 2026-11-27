@@ -1,0 +1,21 @@
+Hi, Thanks for downloading the extension.
+
+There is only 1 feature:
+
+Alt Account
+
+They allow you to have 3 accounts MAX
+
+If you want to delete one of the accounts, Go into Inspect Element (RIGHT CLICK THE EXTENSION UI! NOT THE WEBSITE)
+Go into Application And You Would See Local Storage, Go There And Click On The Website. You would see Alt1, Alt2, Alt3. If you want to delete The Account number 3. You would dete Alt3.
+
+Main Account Is Extracted Current Token. You can change the Accounts however you like.
+
+If you suspect that there is a virus in this. You can check The source code.
+
+If you want to use this. Go into extensions and Turn On Developer mode. If you unpacked the zip file. Select "Load Unpacked"  or something like that.
+
+Then select the extensions
+Alright thank bye.
+
+Made By Kebab Fan.

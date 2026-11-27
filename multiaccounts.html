@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 200px;
+      height: 300px;
+      padding: 16px;
+      font-family: system-ui, sans-serif;
+      text-align: center;
+     background-image: url("bg.PNG");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            background-position: center;
+    }
+    button {
+      padding: 8px 14px;
+      font-size: 14px;
+      cursor: pointer;
+      background-color: blue;
+      border-radius: 10px;
+      border: none;
+       
+    }
+    #addbutton {
+      padding: 8px 14px;
+      font-size: 14px;
+      cursor: pointer;
+      background-color: blue;
+      border-radius: 10px;
+      border: none;
+      position: absolute;
+      top: 5px;
+      right: 3px;
+    }
+    #alt1 {
+      position: absolute;
+      top: 120px;
+      right: 80px;
+      
+    }
+    #alt2 {
+      position: absolute;
+      top: 180px;
+      right: 80px;
+      
+    }
+    #alt3 {
+      position: absolute;
+      top: 240px;
+      right: 80px;
+      
+    }
+    #Info {
+      position: absolute;
+      bottom: 0px;
+      right: 0px;
+      font-size: 10px;
+    }
+    #statusMsg {
+      position: absolute;
+      bottom: 40px;
+      right: 14px;
+      font-weight: bolder;
+      font-size: 10px;
+
+    }
+    #statusMsg1 {
+      position: absolute;
+      top: 0px;
+      right: 80px;
+      font-weight: bolder;
+      font-size: 10px;
+
+    }
+  </style>
+</head>
+<body>
+  <h3 id="title">Multi-Accounts</h3>
+  <button id="clickBtn">Main account</button>
+  <button id="addbutton">+</button>
+
+  <script src="althandler.js"></script>
+  <p id="statusMsg"></p>
+  <p id="statusMsg1"></p>
+
+  <p id="Info">Main account is set to the current account that was on the game</p>
+</body>
+</html>

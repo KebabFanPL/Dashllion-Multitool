@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "Dashllion MultiTool",
+  "version": "1.0.0",
+  "description": "An extension that allows ALT-Accounts for Dashllion.",
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Dashllion MultiTool"
+  },
+  "host_permissions":
+    [
+      "https://dashllion.com/"
+      ], 
+  "permissions": [
+    "scripting"
+  ],
+          "icons": {
+          "16": "icons/icon16.png",
+          "32": "icons/icon32.png",
+          "48": "icons/icon48.png",
+          "128": "icons/icon128.png"
+        },
+  "content_scripts": [
+    {
+      "matches": ["https://dashllion.com/"],
+      "js": ["althandler.js"]
+      
+      
+    }]
+        
+}
